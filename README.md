@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## 💻 About Me
-- 🌱 I’m currently learning Web Development, Data Structures and Algorithms, AI and ML, Blockchain.
+- 🌱 I’m currently learning Web Development, Data Structures and Algorithms, AI and ML.
 - 👨‍💻 I love building Web Apps, AI models and more.
 - 🎯 My goal is to become a full stack developer, contribute to the community🗿.
